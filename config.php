@@ -17,7 +17,7 @@ define("URLSITE", "http://localhost/DAES/unidad16/mvc/");
 // Base de Datos
 define("HOST", "localhost");
 define("BASEDATOS", "mvc_crud");
-define("USUARIO", "mvcapp");
+define("USUARIO", "mvcap");
 define("CONTRASENA", "");
 
 define("PDO_MYSQL_CON", "mysql:host=" . HOST .";dbname=" . BASEDATOS . ";charset=utf8");
