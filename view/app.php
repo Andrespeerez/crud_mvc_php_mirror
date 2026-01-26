@@ -14,6 +14,6 @@ require("view/layout/header.php");
 
 <h1>CRUD :: PÁGINA PRINCIPAL</h1>
 
-<br>
+
 
 <?php require("view/layout/footer.php"); ?>

@@ -4,7 +4,7 @@
 
 <br>
 
-<h2>EDITAR ARTÍCULO</h2>
+<h2>EDITAR</h2>
 
 <form action="<?= URLSITE . "index.php?c=articulo&m=modificar&id=" . $articulo->id ?>" method="post">
     <label for="referencia"  class="form-label">Referencia</label>

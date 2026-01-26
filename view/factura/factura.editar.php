@@ -21,7 +21,7 @@ if ($hasClienteID)
 }
 ?>
 
-<h1>FACTURAS</h1>
+<h1>factura</h1>
 
 <br>
 
